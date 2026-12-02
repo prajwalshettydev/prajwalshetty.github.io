@@ -386,6 +386,13 @@ Every month, hundreds of new AI models are released. The Unreal MCP project focu
 
 ![image-center](https://res.cloudinary.com/dwfkishzf/image/upload/v1782134426/Projects/ad961d78-ab56-40b2-9870-015b0299e984.webp){: .align-center}
 
+<div style="max-width: 550px; margin: 1.5em auto;">
+  <blockquote class="twitter-tweet" data-dnt="true" data-media-max-width="560">
+    <a href="https://twitter.com/shettyprajwal_/status/1903630310480269685">Unreal MCP demo on X</a>
+  </blockquote>
+</div>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 
 ### Procedural Runtime Terrain and Road system with UE5 and C++ - Hobby Project
 
