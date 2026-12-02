@@ -367,7 +367,7 @@ From the meter to the top. An open-world story game set on the real streets of B
 <a href="https://x.com/shettyprajwal_" class="btn btn--inverse">Dev logs on X</a>{:target="_blank"}
 <a href="" class="btn btn--disabled">Work in progress</a>
 
-<div style="display: flex; flex-direction: column; gap: 14px; margin: 1.2em 0 2em;">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 1.2em 0 2em;">
   <img src="/assets/portfolio/nkb-on-foot.webp" alt="Nande Kano Bengaluru: walking a busy Bengaluru street" loading="lazy" width="1920" height="1080" style="width: 100%; height: auto; border-radius: 8px; margin: 0;">
   <img src="/assets/portfolio/nkb-market.webp" alt="Nande Kano Bengaluru: a busy Shivajinagar market square" loading="lazy" width="1600" height="900" style="width: 100%; height: auto; border-radius: 8px; margin: 0;">
 </div>
