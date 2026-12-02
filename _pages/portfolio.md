@@ -181,7 +181,7 @@ galleryProjectGifs:
     image_path: https://res.cloudinary.com/dwfkishzf/image/upload/f_gif,fl_lossy/q_50/v1743375027/Blogsite1/Portfolio/DemoDSP-MadewithClipchamp-ezgif.com-optimize_2_yaki7y.gif
     alt: ""
     title: ""
-  - url: "/portfolio#unreal-mcp---generative-ai-support-plugin"
+  - url: "/portfolio#unreal-mcp---open-source-ai-plugin-for-unreal-engine"
     image_path: https://res.cloudinary.com/dwfkishzf/image/upload/f_gif,fl_lossy/q_50/v1743363291/Blogsite1/Portfolio/UnrealMcpDemo_kt2rf9.gif
     alt: ""
     title: ""
@@ -198,15 +198,6 @@ gallerySpaceClipper:
     image_path: /assets/portfolio/space-clipper-pylon.jpg
     alt: "An electricity pylon and power lines over farmland, rendered in Unreal Engine"
     title: "Energy infrastructure in Unreal Engine"
-galleryNKB:
-  - url: /assets/portfolio/nkb-soudha.jpg
-    image_path: /assets/portfolio/nkb-soudha.jpg
-    alt: "Nande Kano Bengaluru: the city in the game"
-    title: "Nande Kano Bengaluru"
-  - url: /assets/portfolio/nkb-street.jpg
-    image_path: /assets/portfolio/nkb-street.jpg
-    alt: "Nande Kano Bengaluru: a street in the game"
-    title: "Nande Kano Bengaluru"
 ---
 <!-- # Prajwal Shetty's Portfolio -->
 Welcome to my portfolio!
@@ -376,23 +367,37 @@ From the meter to the top. An open-world story game set on the real streets of B
 <a href="https://x.com/shettyprajwal_" class="btn btn--inverse">Dev logs on X</a>{:target="_blank"}
 <a href="" class="btn btn--disabled">Work in progress</a>
 
-{% include gallery id="galleryNKB" layout="half" caption="" %}
+<div style="display: flex; flex-direction: column; gap: 14px; margin: 1.2em 0 2em;">
+  <img src="/assets/portfolio/nkb-on-foot.webp" alt="Nande Kano Bengaluru: walking a busy Bengaluru street" loading="lazy" width="1920" height="1080" style="width: 100%; height: auto; border-radius: 8px; margin: 0;">
+  <img src="/assets/portfolio/nkb-market.webp" alt="Nande Kano Bengaluru: a busy Shivajinagar market square" loading="lazy" width="1600" height="900" style="width: 100%; height: auto; border-radius: 8px; margin: 0;">
+</div>
 
-### Unreal MCP - Generative AI Support Plugin
-200+ Stars on Github! 
-Every month, hundreds of new AI models are released. The Unreal MCP project focuses on integrating Model Control Protocol (MCP) with Unreal Engine 5.5 to support cutting-edge LLM/GenAI models and create a long-term support plugin for game development.
+### Unreal MCP - Open-source AI plugin for Unreal Engine
 
-<a href="https://github.com/prajwalshettydev/UnrealGenAISupport" class="btn btn--inverse">Github</a>{:target="_blank"}
+**600+ stars on GitHub.** Every month brings new AI models. Unreal MCP keeps Unreal Engine 5 up to date with them: it lets AI assistants such as Claude Desktop and Cursor drive the Unreal Editor through the Model Context Protocol (spawning and editing actors, building Blueprints, running Python), and gives games one API for LLMs from OpenAI, Anthropic, Google, DeepSeek and others. Free, open source and maintained for the long term.
 
-![image-center](https://res.cloudinary.com/dwfkishzf/image/upload/v1782134426/Projects/ad961d78-ab56-40b2-9870-015b0299e984.webp){: .align-center}
+<a href="https://github.com/prajwalshettydev/UnrealGenAISupport" class="btn btn--inverse">GitHub</a>{:target="_blank"}
+<a href="https://github.com/prajwalshettydev/UnrealGenAISupport/stargazers" target="_blank" rel="noopener" style="vertical-align: middle; margin-left: 6px;"><img src="https://img.shields.io/github/stars/prajwalshettydev/UnrealGenAISupport?style=social" alt="GitHub stars for Unreal MCP" style="display: inline; margin: 0;"></a>
 
-<div style="max-width: 550px; margin: 1.5em auto;">
+<div style="max-width: 550px; margin: 1.5em auto 2em;">
   <blockquote class="twitter-tweet" data-dnt="true" data-media-max-width="560">
     <a href="https://twitter.com/shettyprajwal_/status/1903630310480269685">Unreal MCP demo on X</a>
   </blockquote>
 </div>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
+### Generative AI plugins for Unreal Engine on Fab
+
+The production side of the same work: four paid plugins on Fab, Epic's marketplace, with long-term support and free updates every month.
+
+- **Gen AI Pro:** chat, vision, streaming, realtime, image generation, text to speech, structured output and tool use across OpenAI, Claude, Gemini, Grok, ElevenLabs and more.
+- **Gen AI Pro China:** the same for Chinese models such as Qwen, Kimi, GLM, Seed and ERNIE.
+- **GenAI Model Generator:** text-to-3D and image-to-3D with Meshy, Tripo, Hunyuan3D, TRELLIS and Rodin, plus remeshing, PBR textures and auto-rigging.
+- **Gen AI Llama:** local LLMs inside your Unreal game through Ollama, LM Studio, vLLM and GGUF, no API keys needed.
+
+<a href="https://www.fab.com/sellers/Muddy%20Terrain%20Games" class="btn btn--inverse">See them on Fab</a>{:target="_blank"}
+
+![Generative AI plugins for Unreal Engine on Fab](https://res.cloudinary.com/dwfkishzf/image/upload/v1782134426/Projects/ad961d78-ab56-40b2-9870-015b0299e984.webp){: .align-center}
 
 ### Procedural Runtime Terrain and Road system with UE5 and C++ - Hobby Project
 
