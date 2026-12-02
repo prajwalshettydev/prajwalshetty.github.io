@@ -16,7 +16,9 @@
                              color: var(--hc-ink) !important; text-decoration: none !important; box-shadow: 0 1px 2px #1b1f2a12; transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
     .hc-wrap .hc-grid a.hc:hover, .hc-wrap .hc-grid a.hc:focus-visible { transform: translateY(-4px); border-color: var(--hc-accent); box-shadow: 0 14px 28px #1b1f2a2e; outline: none; }
     .hc-wrap .hc-grid a.hc img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; margin: 0; border-radius: 0; border-bottom: 1px solid var(--hc-line); }
-    .hc-wrap .hc-body { padding: 13px 14px 14px; }
+    .hc-wrap .hc-body { padding: 14px 14px 18px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .hc-wrap .hc-body small { font-size: .74rem; line-height: 1.4; color: var(--hc-muted); }
+    .hc-wrap .hc-grid a.hc.premium .hc-body small { color: #b9bec8; }
     .hc-wrap .hc-body b { font-size: .9rem; line-height: 1.25; color: inherit; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
     .hc-wrap .hc-body b i { font-style: normal; color: var(--hc-muted); transition: transform .18s ease; }
     .hc-wrap .hc-grid a.hc:hover .hc-body b i { transform: translateX(3px); color: var(--hc-ink); }
@@ -30,19 +32,19 @@
   <div class="hc-grid">
     <a class="hc premium" href="mailto:mail@prajwalshetty.com?subject=Hello%20Prajwal">
       <img src="/assets/hi/work-480.jpg" srcset="/assets/hi/work-360.jpg 360w, /assets/hi/work-480.jpg 480w, /assets/hi/work-720.jpg 720w" sizes="{{ hc_sizes }}" alt="An airmail letter addressed to mail@prajwalshetty.com" width="960" height="600" loading="lazy">
-      <div class="hc-body"><b>Work with me <i>→</i></b></div>
+      <div class="hc-body"><b>Work with me <i>→</i></b><small>Freelance, consulting and collaborations</small></div>
     </a>
     <a class="hc" href="https://www.fab.com/sellers/Muddy%20Terrain%20Games" target="_blank" rel="noopener">
       <img src="/assets/hi/fab-480.jpg" srcset="/assets/hi/fab-360.jpg 360w, /assets/hi/fab-480.jpg 480w, /assets/hi/fab-720.jpg 720w" sizes="{{ hc_sizes }}" alt="Muddy Terrain Games plugins on Fab" width="960" height="600" loading="lazy">
-      <div class="hc-body"><b>Unreal plugins <i>→</i></b></div>
+      <div class="hc-body"><b>Unreal plugins <i>→</i></b><small>Generative AI plugins for Unreal Engine on Fab</small></div>
     </a>
     <a class="hc" href="https://www.imdb.com/list/ls4114178293/" target="_blank" rel="noopener">
       <img src="/assets/hi/movies-480.jpg" srcset="/assets/hi/movies-360.jpg 360w, /assets/hi/movies-480.jpg 480w, /assets/hi/movies-720.jpg 720w" sizes="{{ hc_sizes }}" alt="A cinema ticket for Prajwal's top 20 films and series on IMDb" width="960" height="600" loading="lazy">
-      <div class="hc-body"><b>Movies <i>→</i></b></div>
+      <div class="hc-body"><b>Movies <i>→</i></b><small>My top 20 films and series on IMDb</small></div>
     </a>
     <a class="hc" href="https://maps.app.goo.gl/v8ubE3oR9eVMw5K56" target="_blank" rel="noopener">
       <img src="/assets/hi/places-480.jpg" srcset="/assets/hi/places-360.jpg 360w, /assets/hi/places-480.jpg 480w, /assets/hi/places-720.jpg 720w" sizes="{{ hc_sizes }}" alt="Passport stamps from places on the Places to visit before you die list" width="960" height="600" loading="lazy">
-      <div class="hc-body"><b>Places <i>→</i></b></div>
+      <div class="hc-body"><b>Places <i>→</i></b><small>Places to visit before you die, on Google Maps</small></div>
     </a>
   </div>
 </section>
