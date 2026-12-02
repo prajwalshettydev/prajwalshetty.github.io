@@ -1,0 +1,35 @@
+# Prajwal Shetty
+
+> Prajwal Shetty (full name Prajwal Shetty Vijaykumar) is a game and software developer from India, living in London. He has 8+ years of experience building games and real-time 3D software in Unreal Engine 5, Unity and Blender, and makes open-source AI plugins for Unreal Engine.
+
+Also known as: Prajwal Shetty Vijaykumar, Prajwal, @shettyprajwal_ on X, prajwalshettydev on GitHub.
+
+## Work and skills
+
+- Unreal Engine 5: C++, Blueprints, materials, animation graphs, multiplayer
+- Unity: C#, plugins, multiplayer (Mirror, Fishnet, PlayFab), Unity as a library in React Native and Ionic apps
+- Blender Python API and add-on development
+- Procedural and runtime mesh generation and loading (glTF, USDZ, OBJ, Draco, KTX)
+- Architectural visualization and automated rendering pipelines
+- LLM and generative AI integration in game engines
+- Platforms shipped: iOS, Android, Windows, macOS; PlayStation 5 devkit and Meta Quest work
+- Has led development teams and shipped products end to end
+
+## Projects
+
+- [Unreal MCP / GenAI Support plugin](https://github.com/prajwalshettydev/UnrealGenAISupport): open-source Unreal Engine plugin for LLMs, generative AI models and the Model Context Protocol (MCP)
+- [Portfolio](https://prajwalshetty.com/portfolio): professional, academic and personal projects
+- [Nande Kano Bengaluru](https://muddyterrain.com/bengaluru): an open-world game set in Bengaluru, made at Muddy Terrain Games
+
+## Pages
+
+- [Home](https://prajwalshetty.com/)
+- [Links](https://prajwalshetty.com/hi)
+- [Blog](https://prajwalshetty.com/blog/)
+- [Contact](https://prajwalshetty.com/contact)
+
+## Elsewhere
+
+- GitHub: https://github.com/prajwalshettydev
+- X: https://x.com/shettyprajwal_
+- LinkedIn: https://www.linkedin.com/in/shettyprajwal/
