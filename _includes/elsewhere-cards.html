@@ -8,8 +8,6 @@
 <section class="hc-wrap" aria-label="Elsewhere">
   <style>
     .hc-wrap { --hc-line: #e3ddd2; --hc-muted: #5f6672; --hc-ink: #17191d; --hc-accent: #e0a800; max-width: 860px; margin: 40px auto 16px; }
-    .hc-wrap .hc-label { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--hc-muted); }
-    .hc-wrap .hc-label::after { content: ""; flex: 1; height: 1px; background: var(--hc-line); }
     .hc-wrap .hc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
     @media (min-width: 700px) { .hc-wrap .hc-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } }
     .hc-wrap .hc-grid a.hc { display: flex; flex-direction: column; background: #ffffff !important; border: 1px solid var(--hc-line); border-radius: 12px; overflow: hidden;
@@ -28,7 +26,7 @@
     .hc-wrap .hc-grid a.hc.premium .hc-body b i { color: #ffd84d; }
     @media (prefers-reduced-motion: reduce) { .hc-wrap .hc-grid a.hc, .hc-wrap .hc-body b i { transition: none; } .hc-wrap .hc-grid a.hc:hover { transform: none; } }
   </style>
-  <div class="hc-label">Elsewhere</div>
+  <div style="text-align: center; font-size: 1rem; margin: 0 0 20px;" aria-hidden="true">🎮</div>
   <div class="hc-grid">
     <a class="hc premium" href="mailto:mail@prajwalshetty.com?subject=Hello%20Prajwal">
       <img src="/assets/hi/work-480.jpg" srcset="/assets/hi/work-360.jpg 360w, /assets/hi/work-480.jpg 480w, /assets/hi/work-720.jpg 720w" sizes="{{ hc_sizes }}" alt="An airmail letter addressed to mail@prajwalshetty.com" width="960" height="600" loading="lazy">
