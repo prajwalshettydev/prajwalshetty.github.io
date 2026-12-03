@@ -113,7 +113,7 @@
     ['Return khaali barbeku, ₹50 extra.', 'I’ll be coming back empty, so fifty extra.'],
     ['Game nodidra? Super ide!', 'Seen the game? It’s really good!', true]
   ];
-  function arrived(f) { return ['Bande! ₹' + f + '. Change illa, saar 🙂', 'Made it! ₹' + f + ', and sorry, no change.']; }
+  function arrived(f) { return ['Mutdvi! ₹' + f + '. Change illa, saar 🙂', 'Made it! ₹' + f + ', and sorry, no change.']; }
 
   function init() {
     var style = document.createElement('style'); style.textContent = css; document.head.appendChild(style);
