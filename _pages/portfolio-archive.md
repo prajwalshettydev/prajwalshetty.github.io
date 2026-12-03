@@ -1,5 +1,6 @@
 ---
-title: Prajwal Shetty's Portfolio
+title: Prajwal Shetty's Portfolio (archive)
+sitemap: false
 feature_image: "https://picsum.photos/2560/600?image=872"
 share: false
 comments: false
@@ -8,7 +9,7 @@ read_time: false
 related: false
 show_date: false
 breadcrumbs: false
-permalink: portfolio
+permalink: portfolio-archive
 toc: true
 toc_sticky: true
 toc_label: "Portfolio"
@@ -157,23 +158,23 @@ galleryBHuman:
     alt: ""
     title: ""
 galleryProjectGifs:
-  - url: "/portfolio#animalia-card-game-net-unity-c-zenject-grpc---kevuru-games"
+  - url: "/portfolio-archive#animalia-card-game-net-unity-c-zenject-grpc---kevuru-games"
     image_path: https://res.cloudinary.com/dwfkishzf/image/upload/f_gif,fl_lossy/q_50/v1743363152/Blogsite1/Portfolio/AnimaliaDemo-MadewithClipchamp-ezgif.com-resize_ogzrqm.gif
     alt: "Animalia Card Game"
     title: "Animalia Card Game"
-  - url: "/portfolio#spacejoys-design-app---unity-as-library-c-react-native"
+  - url: "/portfolio-archive#spacejoys-design-app---unity-as-library-c-react-native"
     image_path: https://res.cloudinary.com/dwfkishzf/image/upload/f_gif,fl_lossy/q_50/v1743363146/Blogsite1/Portfolio/DesignYourImaginationwithSpacejoy-ezgif.com-optimize_znjzyd.gif
     alt: "Spacejoy Design App"
     title: "Spacejoy Design App"
-  - url: "/portfolio#become-human-an-llm-driven-massai-npc-world-in-ue5-c---kingston-university"
+  - url: "/portfolio-archive#become-human-an-llm-driven-massai-npc-world-in-ue5-c---kingston-university"
     image_path: https://res.cloudinary.com/dwfkishzf/image/upload/f_gif,fl_lossy/q_50/v1743363509/Blogsite1/Portfolio/BHDemoGif_vqqv7s.gif
     alt: "Become Human LLM-Driven NPCs"
     title: "Become Human LLM-Driven NPCs"
-  - url: "/portfolio#starship-simulator-for-playstation-5-and-unreal-c---kingston-university"
+  - url: "/portfolio-archive#starship-simulator-for-playstation-5-and-unreal-c---kingston-university"
     image_path: https://res.cloudinary.com/dwfkishzf/image/upload/f_gif,fl_lossy/q_50/v1743363244/Blogsite1/Portfolio/StarshipSimShort-MadewithClipchamp-ezgif.com-optimize_pltf9d.gif
     alt: "Starship Simulator PS5"
     title: "Starship Simulator PS5"
-  - url: "/portfolio#moba-in-unitys-hdrp-mirror-c---kevuru-games"
+  - url: "/portfolio-archive#moba-in-unitys-hdrp-mirror-c---kevuru-games"
     image_path: https://res.cloudinary.com/dwfkishzf/image/upload/f_gif,fl_lossy/q_50/v1743375188/Blogsite1/Portfolio/BattleAxesGameplay_Early_Testfootage-ezgif.com-optimize_fwq6wz.gif
     alt: "MOBA in Unity HDRP"
     title: "MOBA in Unity HDRP"
@@ -181,11 +182,11 @@ galleryProjectGifs:
     image_path: https://res.cloudinary.com/dwfkishzf/image/upload/f_gif,fl_lossy/q_50/v1743375027/Blogsite1/Portfolio/DemoDSP-MadewithClipchamp-ezgif.com-optimize_2_yaki7y.gif
     alt: ""
     title: ""
-  - url: "/portfolio#unreal-mcp---open-source-ai-plugin-for-unreal-engine"
+  - url: "/portfolio-archive#unreal-mcp---open-source-ai-plugin-for-unreal-engine"
     image_path: https://res.cloudinary.com/dwfkishzf/image/upload/f_gif,fl_lossy/q_50/v1743363291/Blogsite1/Portfolio/UnrealMcpDemo_kt2rf9.gif
     alt: ""
     title: ""
-  - url: "/portfolio#spacejoys-designer-focused-desktop-and-tablet-app"
+  - url: "/portfolio-archive#spacejoys-designer-focused-desktop-and-tablet-app"
     image_path: https://res.cloudinary.com/dwfkishzf/image/upload/c_crop,h_270,w_480,x_0,y_50/f_gif,fl_lossy/q_50/v1743363448/Blogsite1/Portfolio/SpacejoyApp-ezgif.com-optimize_tyap8n.gif
     alt: "Spacejoy Designer App"
     title: "Spacejoy Designer App"
@@ -200,7 +201,7 @@ gallerySpaceClipper:
     title: "Energy infrastructure in Unreal Engine"
 ---
 <!-- # Prajwal Shetty's Portfolio -->
-Welcome to my portfolio!
+This is the older version of my portfolio. [See the current one](/portfolio).
 
 <!-- ## Project Highlights
 {% include gallery id="galleryProjectGifs" layout="half" caption="" %} -->
@@ -209,8 +210,7 @@ Welcome to my portfolio!
 
 <a href="/assets/docs/prajwal-shetty-resume.pdf" class="btn btn--inverse">Resume</a>{:target="_blank"}
 <a href="mailto:mail@prajwalshetty.com?subject=Hello%20Prajwal" class="btn btn--primary">Work with me</a>
-<!-- <a href="https://github.com/prajwalshettydev/" class="btn btn--inverse">Github</a>{:target="_blank"}
-<a href="https://www.linkedin.com/in/shettyprajwal/" class="btn btn--inverse">Linkedin</a>{:target="_blank"} -->
+<!-- <a href="https://github.com/prajwalshettydev/" class="btn btn--inverse">Github</a>{:target="_blank"} -->
 
 ## Professional Projects:
 ### Animalia Card Game, .Net, Unity C#, Zenject, gRPC - Kevuru Games

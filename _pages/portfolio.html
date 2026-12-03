@@ -1,0 +1,509 @@
+---
+title: Prajwal Shetty's Portfolio
+permalink: portfolio
+layout: single-no-title
+author_profile: false
+classes: wide
+share: false
+comments: false
+read_time: false
+related: false
+show_date: false
+breadcrumbs: false
+description: "Prajwal Shetty's portfolio: games, real-time 3D apps and AI tools in Unreal Engine, Unity and Blender."
+terrain:
+  - v1683140916/Traffic%20Tales/FvOcMeUWIAA8sSu_pnfhyh.png
+  - v1683140926/Traffic%20Tales/FvOcMfgWIAM9YQC_calbyp.jpg
+  - v1683140980/Traffic%20Tales/Screenshot_2023-05-04_002229_sbln3y.png
+  - v1683140921/Traffic%20Tales/FvOcMfHXoAExCS6_vkbzya.jpg
+  - v1683142298/Traffic%20Tales/Screenshot_2023-05-04_002259_swcebn.png
+  - v1683142285/Traffic%20Tales/Screenshot_2023-05-04_002644_zsiuzd.png
+---
+{%- comment -%}
+  Portfolio. The older, longer version lives at /portfolio-archive.
+  - One button (Work with me); everything else is a quiet text link. Filters are tabs, not pills, so they don't read as buttons.
+  - Every project has the same shape: type, title, company with logo, what it is, what I did, stack as logos, links; media on the right.
+  - Media keeps its real shape (no cropping): uniform sets sit in a grid, mixed sets in two masonry columns.
+  - Videos load only when played. Tech logos come from Simple Icons (CC0), company logos from Google's favicon service.
+{%- endcomment -%}
+{%- assign cdn = "https://res.cloudinary.com/dwfkishzf/image/upload/" -%}
+{%- assign si = "https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/" -%}
+{%- assign fav = "https://www.google.com/s2/favicons?sz=64&domain=" -%}
+{%- capture yt -%}<button type="button" class="pf-yt" data-yt="ID" aria-label="Play video"><img src="https://img.youtube.com/vi/VID/hqdefault.jpg" alt="" loading="lazy"></button>{%- endcapture -%}
+<div class="pf">
+<style>
+  /* centre the page: no sidebar here, so drop the space the theme keeps for one */
+  #main .sidebar { display: none !important; }
+  #main .page { float: none !important; width: 100% !important; max-width: 1060px; margin: 0 auto !important; padding-left: 0 !important; padding-right: 0 !important; }
+
+  .pf { --ink: #17191d; --muted: #5f6672; --line: #e3ddd2; --paper: #f6f3ee; --gold: #8a6400; --sun: #ffd84d;
+        color: var(--ink); font-size: 1rem; line-height: 1.6; }
+  .pf h1, .pf h2, .pf h3 { border: 0 !important; margin: 0 !important; padding: 0 !important; background: none !important; }
+  .pf a, .pf a:hover { background-color: transparent !important; text-decoration: none !important; }
+  .pf img { margin: 0; display: block; }
+
+  /* hero: one button, the rest are quiet links */
+  .pf-hero { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 34px; align-items: center; padding: 8px 0 30px; }
+  /* the frame stays square to the page; only the photo inside turns, to level the desk and pillar */
+  .pf-me { width: 200px; height: 236px; overflow: hidden; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 10px 24px #1b1f2a1f; }
+  .pf-me img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; transform: rotate(7deg) scale(1.2); }
+  .pf-eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .pf-hero h1 { font-size: 2.2rem; line-height: 1.15; margin: 6px 0 10px !important; }
+  .pf-lead { font-size: 1.08rem; color: #3b4048; max-width: 46em; margin: 0 0 20px; }
+  .pf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+  .pf .pf-cta { display: inline-block; padding: 10px 20px; border-radius: 999px; font-size: .88rem; font-weight: 700;
+            background-color: var(--ink) !important; color: #fff !important; transition: transform .15s; }
+  .pf .pf-cta:hover { background-color: #000 !important; transform: translateY(-1px); }
+  .pf-quiet { display: inline-flex; align-items: center; gap: 7px; font-size: .88rem; font-weight: 600; color: var(--ink) !important;
+              border-bottom: 2px solid transparent; transition: border-color .15s; }
+  .pf-quiet:hover { border-bottom-color: var(--sun); }
+  .pf-quiet img { width: 15px; height: 15px; opacity: .8; }
+
+  /* filters as tabs */
+  .pf-tabs { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--line);
+             display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 10px 0 0; }
+  .pf-tabs button { font: inherit; font-size: .84rem; font-weight: 600; color: var(--muted); background: none; border: 0; cursor: pointer;
+                    padding: 4px 0 10px; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+  .pf-tabs button:hover { color: var(--ink); }
+  .pf-tabs button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--sun); }
+
+  /* sections and items */
+  .pf-group > h2 { font-size: .78rem !important; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+                   display: flex !important; align-items: center; gap: 12px; margin: 34px 0 4px !important; }
+  .pf-group > h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .pf-item { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px; padding: 26px 0 30px; border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+  .pf-group .pf-item:last-child { border-bottom: 0; }
+  .pf-item.solo { grid-template-columns: 1fr; }
+  .pf-item.solo p { max-width: 46em; }
+  .pf-kind { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+  .pf-item h3 { font-size: 1.3rem; line-height: 1.25; margin-bottom: 6px !important; }
+  .pf-org { display: flex; align-items: center; gap: 8px; font-size: .84rem; color: var(--muted); margin-bottom: 14px; }
+  .pf-org img { width: 20px; height: 20px; border-radius: 5px; }
+  .pf-item p { font-size: .93rem; margin: 0 0 10px; color: #2d3137; }
+  .pf-item ul { font-size: .9rem; margin: 0 0 14px 1.1em; padding: 0; color: #2d3137; }
+  .pf-item li { margin: 0 0 4px; }
+
+  /* stack: logos where a logo exists, quiet words where it doesn't */
+  .pf-stack { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 6px 0 16px; }
+  .pf-stack img { width: 20px; height: 20px; opacity: .72; transition: opacity .15s; }
+  .pf-stack img:hover { opacity: 1; }
+  .pf-stack span { display: inline-flex; align-items: center; height: 20px; font-size: .78rem; font-weight: 600; line-height: 1; color: #4f5560; }
+  .pf-stack img.big { width: 30px; height: 30px; margin: -5px -3px; }
+  .pf-links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+  .pf-links a { font-size: .86rem; font-weight: 600; color: var(--ink) !important; border-bottom: 2px solid var(--sun); line-height: 1.5; }
+  .pf-links a:hover { border-bottom-color: var(--ink); }
+
+  /* media keeps its real shape */
+  .pf-media { display: grid; gap: 10px; align-content: start; }
+  .pf-media.g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pf-media.g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pf-media.mas { display: block; columns: 2; column-gap: 10px; }
+  .pf-media.mas > * { break-inside: avoid; margin-bottom: 10px; }
+  .pf-media .wide { grid-column: 1 / -1; }
+  .pf-shot { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+  .pf-shot img { width: 100%; height: auto; transition: transform .3s ease; }
+  .pf-shot:hover img { transform: scale(1.025); }
+  .pf-media.phones .pf-shot { border-radius: 14px; }
+
+  .pf-yt { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; border-radius: 10px; overflow: hidden; cursor: pointer; background: #000; }
+  .pf-yt img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .88; transition: opacity .2s; }
+  .pf-yt:hover img { opacity: 1; }
+  .pf-yt::after { content: ""; position: absolute; left: 50%; top: 50%; width: 64px; height: 44px; transform: translate(-50%, -50%); border-radius: 12px;
+                  background: #ff0033 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center / 26px no-repeat; }
+  .pf-yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .pf-hidden { display: none !important; }
+  .pf-archive { margin: 40px 0 0; font-size: .8rem; color: var(--muted); }
+  .pf-archive a { color: var(--muted) !important; border-bottom: 1px solid var(--line); }
+
+  @media (max-width: 760px) { .pf-item { grid-template-columns: 1fr; gap: 16px; } .pf-hero { grid-template-columns: 1fr; gap: 18px; } .pf-me { width: 150px; height: 176px; } .pf-hero h1 { font-size: 1.75rem; } }
+  @media (prefers-reduced-motion: reduce) { .pf-cta, .pf-shot img { transition: none; } }
+</style>
+
+<header class="pf-hero">
+  <div class="pf-me"><img src="/assets/portfolio/prajwal-at-work.webp" alt="Prajwal Shetty at work at a laptop" width="465" height="480"></div>
+  <div>
+  <div class="pf-eyebrow">Portfolio</div>
+  <h1>Prajwal Shetty</h1>
+  <p class="pf-lead">Lead game and software developer. 8+ years shipping games, real-time 3D apps and developer tools with Unreal Engine, Unity and Blender, on mobile, desktop, VR and PlayStation 5.</p>
+  <div class="pf-actions">
+    <a class="pf-cta" href="mailto:mail@prajwalshetty.com?subject=Hello%20Prajwal">Work with me</a>
+    <a class="pf-quiet" href="/assets/docs/prajwal-shetty-resume.pdf" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" style="opacity:.8"><path fill="currentColor" d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 1.5V9h5.5L13 3.5ZM8 13h8v1.6H8V13Zm0 3.4h8V18H8v-1.6Z"/></svg>Resume</a>
+    <a class="pf-quiet" href="https://github.com/prajwalshettydev" target="_blank" rel="noopener"><img src="{{ si }}github.svg" alt="">GitHub</a>
+  </div>
+  </div>
+</header>
+
+<nav class="pf-tabs" aria-label="Show a section">
+  <button type="button" data-f="all" aria-pressed="true">All</button>
+  <button type="button" data-f="pro" aria-pressed="false">Professional</button>
+  <button type="button" data-f="tools" aria-pressed="false">Engine tools and AI</button>
+  <button type="button" data-f="uni" aria-pressed="false">Kingston University</button>
+  <button type="button" data-f="personal" aria-pressed="false">Personal</button>
+</nav>
+
+<!-- ===================== Professional ===================== -->
+<section class="pf-group" data-group="pro">
+  <h2>Professional work</h2>
+
+  <article class="pf-item" id="spacejoy-app" data-tags="unity tools">
+    <div>
+      <div class="pf-kind">Mobile app</div>
+      <h3>Spacejoy Design app</h3>
+      <div class="pf-org"><img src="{{ fav }}spacejoy.com" alt="Spacejoy">Spacejoy · iOS and Android</div>
+      <p>A mobile interior design app that loads and lets you play with 70,000+ 3D furniture and decor models in real time, built as Unity as a library inside React Native.</p>
+      <ul>
+        <li>Led the team that built it; it reached 100k organic iOS downloads within 3 months of launch.</li>
+        <li>Product layout, group actions, product swaps, wall paint and more.</li>
+      </ul>
+      <div class="pf-stack"><img src="{{ si }}unity.svg" alt="Unity" title="Unity"><img src="{{ si }}react.svg" alt="React Native" title="React Native"><span>C#</span><span>Runtime glTF</span></div>
+      <div class="pf-links"><a href="https://www.spacejoy.com/" target="_blank" rel="noopener">Website ↗</a></div>
+    </div>
+    <div class="pf-media g3 phones">
+      <a class="pf-shot" href="{{ cdn }}v1694287790/Spacejoy/750x750bb_o9e4jm.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}w_400,q_80/v1694287790/Spacejoy/750x750bb_o9e4jm.jpg" alt="Spacejoy app on the App Store" width="422" height="750" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1694287790/Spacejoy/750x750bb_1_rzgnyv.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}w_400,q_80/v1694287790/Spacejoy/750x750bb_1_rzgnyv.jpg" alt="Spacejoy app on the App Store" width="422" height="750" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1694287789/Spacejoy/750x750bb_3_tmafua.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}w_400,q_80/v1694287789/Spacejoy/750x750bb_3_tmafua.jpg" alt="Spacejoy app on the App Store" width="422" height="750" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item" id="animalia" data-tags="unity multiplayer">
+    <div>
+      <div class="pf-kind">Online card game</div>
+      <h3>Animalia</h3>
+      <div class="pf-org"><img src="{{ fav }}kevurugames.com" alt="Kevuru Games">Kevuru Games · Unity client, .NET server</div>
+      <p>An independent free-to-play online card game with meme creatures, similar to Blizzard's Hearthstone.</p>
+      <ul>
+        <li>Worked on both client and server.</li>
+        <li>PvP, spells, abilities and gemstones, with per-card ability animations and effects.</li>
+      </ul>
+      <div class="pf-stack"><img src="{{ si }}unity.svg" alt="Unity" title="Unity"><img src="{{ si }}dotnet.svg" alt=".NET" title=".NET"><span>C#</span><span>gRPC</span><span>Zenject</span><span>Stateless</span></div>
+      <div class="pf-links"><a href="https://animalia.games/" target="_blank" rel="noopener">Website ↗</a><a href="https://x.com/Animalia_games" target="_blank" rel="noopener">X ↗</a></div>
+    </div>
+    <div class="pf-media g2">
+      <div class="wide">{{ yt | replace: "VID", "4_iqu9xkhgM" | replace: "ID", "4_iqu9xkhgM?start=15" }}</div>
+      <a class="pf-shot" href="{{ cdn }}f_auto,q_auto/v1/Projects/AAlia/m6s6kmasd47txrb9ybzw" target="_blank" rel="noopener"><img src="{{ cdn }}f_auto,q_auto,w_600/v1/Projects/AAlia/m6s6kmasd47txrb9ybzw" alt="Animalia gameplay" width="1920" height="1080" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}f_auto,q_auto/v1/Projects/AAlia/ueixn2woxiiicdlt7kbl" target="_blank" rel="noopener"><img src="{{ cdn }}f_auto,q_auto,w_600/v1/Projects/AAlia/ueixn2woxiiicdlt7kbl" alt="Animalia gameplay" width="1919" height="1079" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item" id="mayaverse" data-tags="unity multiplayer">
+    <div>
+      <div class="pf-kind">Multiplayer game</div>
+      <h3>Battle arena vertical slice</h3>
+      <div class="pf-org"><img src="{{ fav }}entermaya.com" alt="Mayaverse">Mayaverse Inc</div>
+      <p>A multiplayer battle arena vertical slice built with Unity and Fish-Networking, under NDA.</p>
+      <div class="pf-stack"><img src="{{ si }}unity.svg" alt="Unity" title="Unity"><span>C#</span><span>Fishnet</span></div>
+      <div class="pf-links"><a href="https://entermaya.com/" target="_blank" rel="noopener">Website ↗</a></div>
+    </div>
+    <div class="pf-media g2">
+      <div class="wide">{{ yt | replace: "VID", "ywuPOFHYWZ8" | replace: "ID", "ywuPOFHYWZ8?start=122" }}</div>
+      <a class="pf-shot" href="{{ cdn }}q_75/v1754826456/Projects/MVerse/cd3ae160f76ae74660ebb18d5b010e0e_cropped_efedbu.webp" target="_blank" rel="noopener"><img src="{{ cdn }}q_75,w_600/v1754826456/Projects/MVerse/cd3ae160f76ae74660ebb18d5b010e0e_cropped_efedbu.webp" alt="Mayaverse battle arena" width="1586" height="892" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}q_75/v1754826760/Projects/MVerse/b657ffeee5263344af856ced56b1575e_cropped_cv5fr8.webp" target="_blank" rel="noopener"><img src="{{ cdn }}q_75/v1754826760/Projects/MVerse/b657ffeee5263344af856ced56b1575e_cropped_cv5fr8.webp" alt="Mayaverse battle arena" width="700" height="394" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item" id="blender-pipeline" data-tags="tools">
+    <div>
+      <div class="pf-kind">Cloud render pipeline</div>
+      <h3>Blender render automation</h3>
+      <div class="pf-org"><img src="{{ fav }}spacejoy.com" alt="Spacejoy">Spacejoy</div>
+      <p>A Blender Cycles plugin running in the cloud as a Docker instance. A design ID goes in, photoreal design images come out.</p>
+      <ul>
+        <li>Batch-rendered the thumbnails for the company's 70,000-model furniture catalogue.</li>
+        <li>Room lighting checks and automated design renders.</li>
+        <li>Works with designs made in both the Unity app and Blender.</li>
+      </ul>
+      <div class="pf-stack"><img src="{{ si }}blender.svg" alt="Blender" title="Blender"><img src="{{ si }}python.svg" alt="Python" title="Python"><img src="{{ si }}cplusplus.svg" alt="C++" title="C++"><img src="{{ si }}docker.svg" alt="Docker" title="Docker"><span>Cycles</span></div>
+    </div>
+    <div class="pf-media g2">
+      <a class="pf-shot" href="{{ cdn }}v1686904929/Spacejoy/60f6b5765a1980002abfca92_1626782377197_sjor9i.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_600/v1686904929/Spacejoy/60f6b5765a1980002abfca92_1626782377197_sjor9i.jpg" alt="An automated Cycles interior render" width="1920" height="1080" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1686904922/Spacejoy/60ec589e5a1980002abfb759_1626103385488_tt7k74.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_600/v1686904922/Spacejoy/60ec589e5a1980002abfb759_1626103385488_tt7k74.jpg" alt="An automated Cycles interior render" width="1920" height="1080" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1686904947/Spacejoy/image_bbc8wh.png" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_600/v1686904947/Spacejoy/image_bbc8wh.png" alt="An automated Cycles interior render" width="1280" height="720" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1686904935/Spacejoy/60f6bcf95a1980002abfcad8_1626783842633_ftefjd.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_600/v1686904935/Spacejoy/60f6bcf95a1980002abfcad8_1626783842633_ftefjd.jpg" alt="An automated Cycles interior render" width="1920" height="1080" loading="lazy"></a>
+      <a class="pf-shot wide" href="{{ cdn }}v1686904880/Spacejoy/RoomGridSample_tapcfv.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_1000/v1686904880/Spacejoy/RoomGridSample_tapcfv.jpg" alt="A grid of room renders from the pipeline" width="1538" height="690" loading="lazy"></a>
+      <a class="pf-shot wide" href="{{ cdn }}v1686904903/Spacejoy/60b656a971906f001c9913bc_compressed_uj0m0j.png" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_1400/v1686904903/Spacejoy/60b656a971906f001c9913bc_compressed_uj0m0j.png" alt="A strip of furniture thumbnails rendered by the pipeline" width="4922" height="294" loading="lazy"></a>
+      <a class="pf-shot wide" href="{{ cdn }}v1686904885/Spacejoy/600808173393b6001c84b345_compressed_wcw0vu.png" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_1400/v1686904885/Spacejoy/600808173393b6001c84b345_compressed_wcw0vu.png" alt="A strip of furniture thumbnails rendered by the pipeline" width="3653" height="353" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item" id="blender-client" data-tags="tools">
+    <div>
+      <div class="pf-kind">Artist tool</div>
+      <h3>Blender client plugin and 3D tooling</h3>
+      <div class="pf-org"><img src="{{ fav }}spacejoy.com" alt="Spacejoy">Spacejoy · Python, C++, glTF, KTX, Draco</div>
+      <p>An in-house Blender add-on for the 3D team.</p>
+      <ul>
+        <li>Pulls hundreds of .blend or glTF furniture models from the cloud and assembles them into one full design.</li>
+        <li>Sets up lighting, camera and render settings, often in one click.</li>
+        <li>Auth, plus 3D processing tools such as quality checks.</li>
+      </ul>
+      <div class="pf-stack"><img src="{{ si }}blender.svg" alt="Blender" title="Blender"><img src="{{ si }}python.svg" alt="Python" title="Python"><img src="{{ si }}khronosgroup.svg" alt="glTF (Khronos)" title="glTF (Khronos)"><span>KTX</span><span>Draco</span></div>
+    </div>
+    <div class="pf-media mas">
+      <a class="pf-shot" href="{{ cdn }}v1686905099/Spacejoy/Screenshot_2023-06-16_120425_tm4ikc.png" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_600/v1686905099/Spacejoy/Screenshot_2023-06-16_120425_tm4ikc.png" alt="The Spacejoy Blender client plugin" width="938" height="743" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1686904999/Spacejoy/Screenshot_2023-06-16_120351_trpndg.png" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_600/v1686904999/Spacejoy/Screenshot_2023-06-16_120351_trpndg.png" alt="The Spacejoy Blender client plugin" width="991" height="638" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1686904880/Spacejoy/Screenshot_2020-10-01_145714_iqhc1p.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_600/v1686904880/Spacejoy/Screenshot_2020-10-01_145714_iqhc1p.jpg" alt="The Spacejoy Blender client plugin" width="1027" height="784" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1686904882/Spacejoy/Annotation_2020-04-28_195523_r5fqdh.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_600/v1686904882/Spacejoy/Annotation_2020-04-28_195523_r5fqdh.jpg" alt="The Spacejoy Blender client plugin" width="771" height="763" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item" id="joyverse" data-tags="unity xr multiplayer">
+    <div>
+      <div class="pf-kind">VR app</div>
+      <h3>Joyverse</h3>
+      <div class="pf-org"><img src="{{ fav }}spacejoy.com" alt="Spacejoy">Spacejoy · Meta Quest 2</div>
+      <p>Multiplayer VR where people get into a space together and design their dream interiors.</p>
+      <div class="pf-stack"><img src="{{ si }}unity.svg" alt="Unity" title="Unity"><img src="{{ si }}meta.svg" alt="Meta Quest" title="Meta Quest"><span>Multiplayer</span></div>
+      <div class="pf-links"><a href="https://www.meta.com/en-gb/experiences/joyverse/5547974825318365/" target="_blank" rel="noopener">Meta Quest store ↗</a></div>
+    </div>
+    <div class="pf-media">{{ yt | replace: "VID", "4km7E6u7A1g" | replace: "ID", "4km7E6u7A1g" }}</div>
+  </article>
+
+  <article class="pf-item" id="designer-app" data-tags="unity tools">
+    <div>
+      <div class="pf-kind">Desktop and tablet app</div>
+      <h3>Spacejoy Designer app</h3>
+      <div class="pf-org"><img src="{{ fav }}spacejoy.com" alt="Spacejoy">Spacejoy · Mac, Windows, iOS and Android tablets</div>
+      <p>The tool for professional interior designers, with far more features than the mobile app, in the spirit of Planner 5D.</p>
+      <div class="pf-stack"><img src="{{ si }}unity.svg" alt="Unity" title="Unity"><span>C#</span><span>UWP</span></div>
+    </div>
+    <div class="pf-media g2">
+      <a class="pf-shot" href="{{ cdn }}v1694287789/Spacejoy/750x750bb_4_kullgh.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}w_600,q_80/v1694287789/Spacejoy/750x750bb_4_kullgh.jpg" alt="Spacejoy Designer app" width="750" height="422" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1694287789/Spacejoy/750x750bb_7_ibcrll.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}w_600,q_80/v1694287789/Spacejoy/750x750bb_7_ibcrll.jpg" alt="Spacejoy Designer app" width="750" height="422" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1694287789/Spacejoy/750x750bb_5_blq2o5.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}w_600,q_80/v1694287789/Spacejoy/750x750bb_5_blq2o5.jpg" alt="Spacejoy Designer app" width="750" height="422" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1694287789/Spacejoy/750x750bb_6_n82drp.jpg" target="_blank" rel="noopener"><img src="{{ cdn }}w_600,q_80/v1694287789/Spacejoy/750x750bb_6_n82drp.jpg" alt="Spacejoy Designer app" width="750" height="422" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item" id="moba" data-tags="unity multiplayer">
+    <div>
+      <div class="pf-kind">PC game</div>
+      <h3>MOBA in Unity HDRP</h3>
+      <div class="pf-org"><img src="{{ fav }}kevurugames.com" alt="Kevuru Games">Kevuru Games</div>
+      <p>A multiplayer online battle arena for PC. Under NDA, so only the early dev reel is public.</p>
+      <ul><li>Game connection, player combat, Mirror networking and other mechanics.</li></ul>
+      <div class="pf-stack"><img src="{{ si }}unity.svg" alt="Unity" title="Unity"><span>HDRP</span><span>C#</span><span>Mirror</span></div>
+    </div>
+    <div class="pf-media">{{ yt | replace: "VID", "HL8MXwn8RHQ" | replace: "ID", "HL8MXwn8RHQ" }}</div>
+  </article>
+
+  <article class="pf-item" id="space-clipper" data-tags="unreal">
+    <div>
+      <div class="pf-kind">Simulation</div>
+      <h3>Earth observation in Unreal Engine</h3>
+      <div class="pf-org"><img src="/assets/portfolio/sci-mark.png" alt="Space Clipper Industries">Space Clipper Industries</div>
+      <p>Earth observation, energy and woodlands: real places built in the engine, in C++.</p>
+      <div class="pf-stack"><img src="{{ si }}unrealengine.svg" alt="Unreal Engine" title="Unreal Engine"><img src="{{ si }}cplusplus.svg" alt="C++" title="C++"><img src="https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/claude.svg" alt="Claude" title="Claude"></div>
+    </div>
+    <div class="pf-media g2">
+      <a class="pf-shot" href="/assets/portfolio/space-clipper-woodland.jpg" target="_blank"><img src="/assets/portfolio/space-clipper-woodland-640.webp" alt="A woodland rendered in Unreal Engine" width="1280" height="720" loading="lazy"></a>
+      <a class="pf-shot" href="/assets/portfolio/space-clipper-pylon.jpg" target="_blank"><img src="/assets/portfolio/space-clipper-pylon-640.webp" alt="A pylon over farmland, rendered in Unreal Engine" width="1280" height="720" loading="lazy"></a>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== Engine tools and AI ===================== -->
+<section class="pf-group" data-group="tools">
+  <h2>Engine tools and AI</h2>
+
+  <article class="pf-item" id="unreal-mcp" data-tags="unreal ai tools">
+    <div>
+      <div class="pf-kind">Open-source plugin</div>
+      <h3>Unreal MCP</h3>
+      <div class="pf-org"><img src="{{ si }}github.svg" alt="GitHub" style="border-radius:0;opacity:.8">Free on GitHub · <a href="https://github.com/prajwalshettydev/UnrealGenAISupport/stargazers" target="_blank" rel="noopener"><img src="https://img.shields.io/github/stars/prajwalshettydev/UnrealGenAISupport?style=social" alt="GitHub stars" style="width:auto;height:20px;border-radius:0"></a></div>
+      <p>New AI models arrive every month. Unreal MCP keeps Unreal Engine up to date with them. It lets AI assistants such as Claude Desktop and Cursor drive the Unreal Editor through the Model Context Protocol: spawning and editing actors, building Blueprints and running Python. Games get one API for LLMs from OpenAI, Anthropic, Google, DeepSeek and more.</p>
+      <div class="pf-stack"><img src="{{ si }}unrealengine.svg" alt="Unreal Engine" title="Unreal Engine"><img src="{{ si }}cplusplus.svg" alt="C++" title="C++"><img src="{{ si }}python.svg" alt="Python" title="Python"><img src="{{ si }}anthropic.svg" alt="Anthropic" title="Anthropic"><img src="{{ si }}openai.svg" alt="OpenAI" title="OpenAI"><img src="{{ si }}googlegemini.svg" alt="Google Gemini" title="Google Gemini"><span>MCP</span></div>
+      <div class="pf-links"><a href="https://github.com/prajwalshettydev/UnrealGenAISupport" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </div>
+    <div class="pf-media">
+      <blockquote class="twitter-tweet" data-dnt="true" data-media-max-width="560"><a href="https://twitter.com/shettyprajwal_/status/1903630310480269685">Watch the Unreal MCP demo on X</a></blockquote>
+    </div>
+  </article>
+
+  <article class="pf-item" id="fab-plugins" data-tags="unreal ai tools">
+    <div>
+      <div class="pf-kind">Plugins</div>
+      <h3>Generative AI plugins on Fab</h3>
+      <div class="pf-org"><img src="{{ fav }}fab.com" alt="Fab">Fab, Epic's marketplace</div>
+      <p>The production side of the same work, with long-term support and monthly updates.</p>
+      <ul>
+        <li><b>Gen AI Pro:</b> chat, vision, streaming, realtime, image generation, speech and tool use across OpenAI, Claude, Gemini, Grok, ElevenLabs and more.</li>
+        <li><b>Gen AI Pro China:</b> the same for Qwen, Kimi, GLM, Seed and ERNIE.</li>
+        <li><b>GenAI Model Generator:</b> text-to-3D and image-to-3D with Meshy, Tripo, Hunyuan3D, TRELLIS and Rodin.</li>
+        <li><b>Gen AI Llama:</b> local LLMs in your game through Ollama, LM Studio, vLLM and GGUF.</li>
+      </ul>
+      <div class="pf-links"><a href="https://www.fab.com/sellers/Muddy%20Terrain%20Games" target="_blank" rel="noopener">See them on Fab ↗</a></div>
+    </div>
+    <div class="pf-media">
+      <a class="pf-shot" href="{{ cdn }}v1782134426/Projects/ad961d78-ab56-40b2-9870-015b0299e984.webp" target="_blank" rel="noopener"><img src="{{ cdn }}w_900,q_80/v1782134426/Projects/ad961d78-ab56-40b2-9870-015b0299e984.webp" alt="The four Gen AI plugins on Fab" width="781" height="704" loading="lazy"></a>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== Kingston ===================== -->
+<section class="pf-group" data-group="uni">
+  <h2>Kingston University</h2>
+
+  <article class="pf-item" id="starship" data-tags="unreal xr">
+    <div>
+      <div class="pf-kind">Console simulator</div>
+      <h3>Starship Simulator</h3>
+      <div class="pf-org"><img src="{{ fav }}kingston.ac.uk" alt="Kingston University">Kingston University · PlayStation 5 devkit</div>
+      <p>Land a starship on the Martian surface with the DualSense controller. Kingston is a PlayStation First partner, so this was built on real PS5 hardware.</p>
+      <ul>
+        <li>True to scale: planet, rocket and forces in close-to-real values.</li>
+        <li>Uses Unreal's Large World Coordinates (double-precision maths, an 88 million km world).</li>
+      </ul>
+      <div class="pf-stack"><img src="{{ si }}unrealengine.svg" alt="Unreal Engine" title="Unreal Engine"><img src="{{ si }}cplusplus.svg" alt="C++" title="C++"><img class="big" src="{{ si }}playstation5.svg" alt="PlayStation 5" title="PlayStation 5"><span>DualSense</span></div>
+      <div class="pf-links"><a href="{{ cdn }}v1733277233/Projects/SShip/zy1w5qshc4xymfrvw4wv.pdf" target="_blank" rel="noopener">Project report ↗</a></div>
+    </div>
+    <div class="pf-media mas">
+      <a class="pf-shot" href="{{ cdn }}f_auto,q_auto/v1/Projects/SShip/qbg4dulkj9oudax94cmt" target="_blank" rel="noopener"><img src="{{ cdn }}f_auto,q_auto,w_600/v1/Projects/SShip/qbg4dulkj9oudax94cmt" alt="Starship simulator" width="1134" height="639" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}f_auto,q_auto/v1/Projects/SShip/rzcl4hymlcdc1edffts3" target="_blank" rel="noopener"><img src="{{ cdn }}f_auto,q_auto,w_600/v1/Projects/SShip/rzcl4hymlcdc1edffts3" alt="Starship simulator" width="1043" height="847" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}f_auto,q_auto/v1/Projects/SShip/vitzda4pdhvspvzbr274" target="_blank" rel="noopener"><img src="{{ cdn }}f_auto,q_auto,w_600/v1/Projects/SShip/vitzda4pdhvspvzbr274" alt="Starship simulator" width="1011" height="813" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}f_auto,q_auto/v1/Projects/SShip/w1d8qzmbrnlsnrej52yn" target="_blank" rel="noopener"><img src="{{ cdn }}f_auto,q_auto/v1/Projects/SShip/w1d8qzmbrnlsnrej52yn" alt="Starship simulator" width="413" height="237" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item" id="become-human" data-tags="unreal ai">
+    <div>
+      <div class="pf-kind">RPG</div>
+      <h3>Become Human</h3>
+      <div class="pf-org"><img src="{{ fav }}kingston.ac.uk" alt="Kingston University">Kingston University · MassAI and LLMs</div>
+      <p>A detective-style RPG where LLMs narrate in real time and the player's choices shape the story. MassAI spawns hundreds of NPCs, each with its own role and backstory.</p>
+      <div class="pf-stack"><img src="{{ si }}unrealengine.svg" alt="Unreal Engine" title="Unreal Engine"><img src="{{ si }}cplusplus.svg" alt="C++" title="C++"><span>MassAI</span><span>LLMs</span></div>
+      <div class="pf-links">
+        <a href="{{ cdn }}v1743379439/Documents/CI7800Report_it8mdj.pdf" target="_blank" rel="noopener">Project report ↗</a>
+        <a href="{{ cdn }}v1735952508/Projects/BHuman/xyvpfhfbixvst52prwib.pdf" target="_blank" rel="noopener">Interim report ↗</a>
+      </div>
+    </div>
+    <div class="pf-media mas">
+      <a class="pf-shot" href="{{ cdn }}f_auto,q_auto/v1/Projects/BHuman/gwswvxyebrqfzhsdjro7" target="_blank" rel="noopener"><img src="{{ cdn }}f_auto,q_auto,w_600/v1/Projects/BHuman/gwswvxyebrqfzhsdjro7" alt="Become Human" width="1462" height="1076" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}f_auto,q_auto/v1/Projects/BHuman/ipsr0efbmmfpgdxsvw4t" target="_blank" rel="noopener"><img src="{{ cdn }}f_auto,q_auto,w_600/v1/Projects/BHuman/ipsr0efbmmfpgdxsvw4t" alt="Become Human" width="979" height="778" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}f_auto,q_auto/v1/Projects/BHuman/su3iwg7iy7sx68jpct0q" target="_blank" rel="noopener"><img src="{{ cdn }}f_auto,q_auto,w_600/v1/Projects/BHuman/su3iwg7iy7sx68jpct0q" alt="Become Human" width="1033" height="937" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}f_auto,q_auto/v1/Projects/BHuman/szbmhga8afdyslqjgoct" target="_blank" rel="noopener"><img src="{{ cdn }}f_auto,q_auto,w_600/v1/Projects/BHuman/szbmhga8afdyslqjgoct" alt="Become Human" width="892" height="709" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item" id="refriger-hater" data-tags="unreal multiplayer">
+    <div>
+      <div class="pf-kind">Multiplayer game</div>
+      <h3>Refriger-hater</h3>
+      <div class="pf-org"><img src="{{ fav }}kingston.ac.uk" alt="Kingston University">Kingston University</div>
+      <p>A team-based, top-down multiplayer game where two teams of refrigerators battle to collect the most resources.</p>
+      <div class="pf-stack"><img src="{{ si }}unrealengine.svg" alt="Unreal Engine" title="Unreal Engine"><img src="{{ si }}cplusplus.svg" alt="C++" title="C++"><span>Multiplayer</span></div>
+      <div class="pf-links">
+        <a href="https://github.com/prajwalshettydev/Refrigerhater" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="{{ cdn }}v1732310810/Documents/Programmers_Report_-_Refrigerhater_1_hykczp.pdf" target="_blank" rel="noopener">Project report ↗</a>
+      </div>
+    </div>
+    <div class="pf-media">
+      <a class="pf-shot" href="https://github.com/prajwalshettydev/Refrigerhater" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_1000/v1732310973/Documents/Academics/Screenshot_2024-03-26_140720_ycjfsw.webp" alt="Refriger-hater gameplay" width="1920" height="1080" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item" id="ai-dungeons" data-tags="ai">
+    <div>
+      <div class="pf-kind">Research</div>
+      <h3>AI-generated game worlds</h3>
+      <div class="pf-org"><img src="{{ fav }}kingston.ac.uk" alt="Kingston University">Kingston University · Team of 4</div>
+      <p>A group project to generate dungeons with deep learning. A teammate wrote up the details.</p>
+      <div class="pf-stack"><img src="{{ si }}python.svg" alt="Python" title="Python"><span>Deep learning</span><span>Procedural</span></div>
+      <div class="pf-links"><a href="https://medium.com/@aquillaorie/my-short-walk-with-ai-generated-game-worlds-e133fd46326b" target="_blank" rel="noopener">Read the write-up ↗</a></div>
+    </div>
+    <div class="pf-media">
+      <a class="pf-shot" href="{{ cdn }}v1732312670/Documents/Academics/285f5c55-a7b8-4bf4-9783-9d38bca4a83d.webp" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_800/v1732312670/Documents/Academics/285f5c55-a7b8-4bf4-9783-9d38bca4a83d.webp" alt="An AI-generated dungeon" width="859" height="511" loading="lazy"></a>
+      <a class="pf-shot" href="{{ cdn }}v1732312767/Documents/Academics/2ae56349-e654-4a66-8759-5a102457d37d.webp" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_900/v1732312767/Documents/Academics/2ae56349-e654-4a66-8759-5a102457d37d.webp" alt="A row of AI-generated dungeons" width="1065" height="317" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item" id="tuvalu" data-tags="unity">
+    <div>
+      <div class="pf-kind">Game</div>
+      <h3>Project Tuvalu</h3>
+      <div class="pf-org"><img src="{{ fav }}kingston.ac.uk" alt="Kingston University">Kingston University · UN climate change theme</div>
+      <p>A turn-based game about a sinking island: every move raises the water, and collectible trinkets force tactical choices.</p>
+      <div class="pf-stack"><span>Game design</span><span>Turn-based</span></div>
+    </div>
+    <div class="pf-media">
+      <a class="pf-shot" href="{{ cdn }}v1743378499/Projects/Screenshot_2025-01-16_183701_xj4j7f.png" target="_blank" rel="noopener" style="max-width:420px"><img src="{{ cdn }}c_scale,w_700/v1743378499/Projects/Screenshot_2025-01-16_183701_xj4j7f.png" alt="Project Tuvalu" width="1104" height="899" loading="lazy"></a>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== Personal ===================== -->
+<section class="pf-group" data-group="personal">
+  <h2>Personal</h2>
+
+  <article class="pf-item" id="terrain" data-tags="unreal tools">
+    <div>
+      <div class="pf-kind">Engine system</div>
+      <h3>Runtime terrain and road system</h3>
+      <div class="pf-org">Hobby project</div>
+      <p>High-performance runtime terrain mesh generation, with a road network and spline system on a procedural island.</p>
+      <div class="pf-stack"><img src="{{ si }}unrealengine.svg" alt="Unreal Engine" title="Unreal Engine"><img src="{{ si }}cplusplus.svg" alt="C++" title="C++"><span>Procedural mesh</span><span>LODs</span><span>Splines</span></div>
+      <div class="pf-links"><a href="/ue5/Generating-Runtime-Mesh-In-Unreal-Engine/">Read the blog post →</a></div>
+    </div>
+    <div class="pf-media mas">
+      {%- for g in page.terrain %}
+      <a class="pf-shot" href="{{ cdn }}{{ g }}" target="_blank" rel="noopener"><img src="{{ cdn }}c_scale,w_600,q_76/{{ g }}" alt="Procedural terrain in Unreal Engine 5" loading="lazy"></a>
+      {%- endfor %}
+    </div>
+  </article>
+
+  <article class="pf-item" id="nkb" data-tags="unreal">
+    <div>
+      <div class="pf-kind">Open-world game</div>
+      <h3>Nande Kano Bengaluru</h3>
+      <div class="pf-org"><img src="https://muddyterrain.com/assets/img/bengaluru/nkb-icon-180.png" alt="Nande Kano Bengaluru">In progress · coming to PC</div>
+      <p>From the meter to the top: an open-world story game on the real streets of Bengaluru.</p>
+      <div class="pf-stack"><img src="{{ si }}unrealengine.svg" alt="Unreal Engine" title="Unreal Engine"><img src="{{ si }}cplusplus.svg" alt="C++" title="C++"><img src="https://cdn.jsdelivr.net/npm/simple-icons@14.15.0/icons/claude.svg" alt="Claude" title="Claude"><span>Open world</span></div>
+      <div class="pf-links"><a href="https://muddyterrain.com/bengaluru" target="_blank" rel="noopener">Game page ↗</a><a href="https://x.com/shettyprajwal_" target="_blank" rel="noopener">Dev logs on X ↗</a></div>
+    </div>
+    <div class="pf-media g2">
+      <a class="pf-shot" href="/assets/portfolio/nkb-on-foot.webp" target="_blank"><img src="/assets/portfolio/nkb-on-foot-640.webp" alt="Walking a busy Bengaluru street" width="640" height="360" loading="lazy"></a>
+      <a class="pf-shot" href="/assets/portfolio/nkb-traffic.webp" target="_blank"><img src="/assets/portfolio/nkb-traffic-640.webp" alt="Traffic on a Bengaluru road" width="640" height="360" loading="lazy"></a>
+      <a class="pf-shot" href="/assets/portfolio/nkb-market.webp" target="_blank"><img src="/assets/portfolio/nkb-market-640.webp" alt="A busy Shivajinagar market square" width="640" height="360" loading="lazy"></a>
+      <a class="pf-shot" href="/assets/portfolio/nkb-rain.webp" target="_blank"><img src="/assets/portfolio/nkb-rain-640.webp" alt="Walking down a Bengaluru road in the rain" width="640" height="360" loading="lazy"></a>
+    </div>
+  </article>
+
+  <article class="pf-item solo" id="rotting-dead" data-tags="unreal ai">
+    <div>
+      <div class="pf-kind">First-person shooter</div>
+      <h3>Fear of the Rotting Dead</h3>
+      <div class="pf-org">Unreal Engine 4 · 2016</div>
+      <p>An early first-person shooter with non-linear, event-driven gameplay across 9 missions. Several AI decision-tree approaches tune zombie horde spawning; the systems are built with functions, macros and Blueprints.</p>
+      <div class="pf-stack"><img src="{{ si }}unrealengine.svg" alt="Unreal Engine" title="Unreal Engine"><span>Blueprints</span><span>Game AI</span></div>
+    </div>
+  </article>
+</section>
+
+<p class="pf-archive"><a href="/portfolio-archive">The older, longer version of this page</a></p>
+
+<script>
+(function () {
+  var root = document.querySelector('.pf');
+  var tabs = root.querySelectorAll('.pf-tabs button');
+  tabs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-f');
+      tabs.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      root.querySelectorAll('.pf-group').forEach(function (g) {
+        g.classList.toggle('pf-hidden', f !== 'all' && g.getAttribute('data-group') !== f);
+      });
+      // jump back to just under the intro so the chosen section starts at the top
+      var h = root.querySelector('.pf-hero'), y = h.getBoundingClientRect().bottom + window.scrollY;
+      if (window.scrollY > y) window.scrollTo({ top: y, behavior: 'smooth' });
+    });
+  });
+  // YouTube loads only when played
+  root.querySelectorAll('.pf-yt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-yt'), sep = id.indexOf('?') > -1 ? '&' : '?';
+      b.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + sep + 'autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe>';
+    }, { once: true });
+  });
+})();
+</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</div>
