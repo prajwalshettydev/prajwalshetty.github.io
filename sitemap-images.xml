@@ -1,0 +1,23 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{%- comment -%} Image sitemap: tells Google Images which photos are of Prajwal Shetty and which page they belong to. {%- endcomment -%}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>{{ '/' | absolute_url }}</loc>
+    <image:image><image:loc>{{ '/assets/images/prajwal-shetty.jpg' | absolute_url }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/assets/images/prajwal-shetty-paris.jpg' | absolute_url }}</image:loc></image:image>
+    {%- for f in site.static_files -%}
+      {%- if f.path contains '/assets/home/' and f.extname == '.jpg' %}
+    <image:image><image:loc>{{ f.path | absolute_url }}</image:loc></image:image>
+      {%- endif -%}
+    {%- endfor %}
+  </url>
+  <url>
+    <loc>{{ '/portfolio' | absolute_url }}</loc>
+    <image:image><image:loc>{{ '/assets/portfolio/prajwal-shetty-at-work.webp' | absolute_url }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/assets/images/prajwal-shetty.jpg' | absolute_url }}</image:loc></image:image>
+  </url>
+</urlset>

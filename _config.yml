@@ -56,7 +56,7 @@ description              : "Prajwal Shetty, a game and software developer in Lon
 url                      : "https://prajwalshetty.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "prajwalshettydev/prajwalshetty.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
-teaser                   : "https://res.cloudinary.com/dwfkishzf/image/upload/q_78/v1676536335/Prajwal%20Profile%20Images/unnamed_rc3y1z.webp" # path of fallback teaser image, e.g. "/assets/images/500x300.png"
+teaser                   : "/assets/images/prajwal-shetty-reading.webp" # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 #logo                     : "https://res.cloudinary.com/dwfkishzf/image/upload/v1693416923/Prajwal%20Profile%20Images/Logo_type_2_-_white_1-cropped_gf7v2n.png" #"https://res.cloudinary.com/dwfkishzf/image/upload/v1676630889/Prajwal%20Profile%20Images/Logo_type_2-Ready_cfqmy7.png" #"/assets/logos/logo.svg" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 logo                     : "https://res.cloudinary.com/dwfkishzf/image/upload/v1676630889/Prajwal%20Profile%20Images/Logo_type_2-Ready_cfqmy7.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
@@ -119,7 +119,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "https://res.cloudinary.com/dwfkishzf/image/upload/q_78/v1676536335/Prajwal%20Profile%20Images/unnamed_rc3y1z.webp" # Open Graph/Twitter default site image
+og_image                 : "/assets/images/prajwal-shetty.jpg" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -143,7 +143,8 @@ author:
   name             : "Prajwal Shetty Vijaykumar"
 #  avatar           : "https://res.cloudinary.com/dwfkishzf/image/upload/c_scale,h_394,q_65/v1687258592/Prajwal%20Profile%20Images/PP-cropped_spzc2a.webp"
 #  avatar           : "https://res.cloudinary.com/dwfkishzf/image/upload/c_scale,q_71,w_465/v1732304677/Prajwal%20Profile%20Images/32debabd-554d-4e31-ac44-d5b9da9383b9.webp"
-  avatar           : "https://res.cloudinary.com/dwfkishzf/image/upload/c_scale,w_405/v1732305393/Prajwal%20Profile%20Images/43BE9B51-41D5-40E8-BA95-32300FB15BB7_1_2_uczvm9.webp"
+  avatar           : "/assets/images/prajwal-shetty-paris.jpg"
+  photo            : "/assets/images/prajwal-shetty.jpg" # main headshot: Person schema image
   bio              : "I see the world in triangles and pixels, dev from the past 8+ years, let’s #makesomethingunreal!"
   location         : "London, 🇬🇧"
   email            : mail@prajwalshetty.com

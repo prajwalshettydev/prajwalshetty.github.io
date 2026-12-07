@@ -134,7 +134,7 @@
       "alternateName": ["Prajwal Shetty Vijaykumar", "Prajwal"],
       "jobTitle": "Game developer",
       "description": {{ site.author.bio | jsonify }},
-      "image": {{ site.author.avatar | jsonify }},
+      "image": {{ site.author.photo | default: site.author.avatar | absolute_url | jsonify }},
       "homeLocation": {"@type": "Place", "name": "London, United Kingdom"},
       "knowsAbout": ["Unreal Engine", "Unity", "Blender", "C++", "C#", "Python", "Game development", "Procedural mesh generation", "Generative AI"],
       "url": {{ '/' | absolute_url |jsonify }}{% if site.social.links %},
